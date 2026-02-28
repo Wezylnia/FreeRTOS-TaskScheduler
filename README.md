@@ -1,6 +1,6 @@
 # FreeRTOS 4-Level Priority Task Scheduler Simulation
 
-> **Team Lead: Serhat Har**  Led a 3-person team in the design and implementation of this project.
+> Led a 3-person team in the design and implementation of this project.
 
 This project was developed as part of the **2025-2026 Fall Semester Operating Systems Course**, with the goal of simulating the task scheduling logic of the FreeRTOS kernel in a PC (Linux/POSIX) environment.
 
